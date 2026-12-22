@@ -2,7 +2,7 @@
 
 # Spinny-wheel
 
-![](/project.svg)
+![](/project.png)
 
 
 
