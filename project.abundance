@@ -160,8 +160,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0179,
-              "y": 0.1731,
+              "x": 0.0176,
+              "y": 0.1065,
               "uniqueID": 1742078894290,
               "name": "Number",
               "options": []
@@ -192,16 +192,16 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0179,
-              "y": 0.1082,
+              "x": 0.0176,
+              "y": 0.1705,
               "uniqueID": 1742078894647,
               "name": "Shape",
               "options": []
             },
             {
               "atomType": "Input",
-              "x": 0.0179,
-              "y": 0.238,
+              "x": 0.0176,
+              "y": 0.2344,
               "uniqueID": 1742078894784,
               "name": "Angle",
               "options": []
@@ -284,7 +284,7 @@
             "svgURL": "https://raw.githubusercontent.com/BarbourSmith/RotatePattern/master/project.svg?sanitize=true"
           },
           "unitsKey": "Inches",
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Fusion",
@@ -591,24 +591,24 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0179,
-                  "y": 0.1082,
+                  "x": 0.0176,
+                  "y": 0.1065,
                   "uniqueID": 1742081851589,
                   "name": "Shape",
                   "options": []
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0179,
-                  "y": 0.1731,
+                  "x": 0.0176,
+                  "y": 0.1705,
                   "uniqueID": 1742081851641,
                   "name": "Number",
                   "options": []
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0179,
-                  "y": 0.238,
+                  "x": 0.0176,
+                  "y": 0.2344,
                   "uniqueID": 1742081851803,
                   "name": "Angle",
                   "options": []
@@ -667,7 +667,7 @@
                 "svgURL": "https://raw.githubusercontent.com/BarbourSmith/RotatePattern/master/project.svg?sanitize=true"
               },
               "unitsKey": "Inches",
-              "fileTypeVersion": 1
+              "fileTypeVersion": 1.1
             },
             {
               "atomType": "Move",
@@ -801,7 +801,7 @@
               "ap2ID": 1742081851681
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Difference",
@@ -916,7 +916,7 @@
           "ap2ID": 1742082147680
         }
       ],
-      "fileTypeVersion": 1
+      "fileTypeVersion": 1.1
     },
     {
       "atomType": "Molecule",
@@ -1411,7 +1411,7 @@
                   "ap2ID": 1742080124362
                 }
               ],
-              "fileTypeVersion": 1
+              "fileTypeVersion": 1.1
             },
             {
               "atomType": "Tag",
@@ -1441,7 +1441,7 @@
               "ap2ID": 1742080091921
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Rotate",
@@ -1732,7 +1732,7 @@
               "ap2ID": 1742182754674
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Move",
@@ -1847,7 +1847,7 @@
           "ap2ID": 1742080518279
         }
       ],
-      "fileTypeVersion": 1
+      "fileTypeVersion": 1.1
     },
     {
       "atomType": "Assembly",
@@ -1961,16 +1961,16 @@
           "name": "Rectangle-Rounded",
           "ioValues": [
             {
-              "name": "Width",
-              "ioValue": 300
-            },
-            {
               "name": "Height",
               "ioValue": 300
             },
             {
               "name": "Radius",
               "ioValue": 20
+            },
+            {
+              "name": "Width",
+              "ioValue": 300
             }
           ],
           "topLevel": false,
@@ -2001,8 +2001,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0179,
-              "y": 0.1731,
+              "x": 0.0176,
+              "y": 0.1065,
               "uniqueID": 1742080749791,
               "name": "Height",
               "type": "number",
@@ -2076,8 +2076,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0179,
-              "y": 0.238,
+              "x": 0.0176,
+              "y": 0.1705,
               "uniqueID": 1742080750042,
               "name": "Radius",
               "type": "number",
@@ -2145,8 +2145,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0179,
-              "y": 0.1082,
+              "x": 0.0176,
+              "y": 0.2344,
               "uniqueID": 1742080750413,
               "name": "Width",
               "type": "number",
@@ -2432,7 +2432,7 @@
             "svgURL": "https://raw.githubusercontent.com/BarbourSmith/Rectangle-Rounded/master/project.svg?sanitize=true"
           },
           "unitsKey": "MM",
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Extrude",
@@ -2542,7 +2542,7 @@
           "ap2ID": 1742080840867
         }
       ],
-      "fileTypeVersion": 1
+      "fileTypeVersion": 1.1
     },
     {
       "atomType": "CutLayout",
@@ -3165,7 +3165,7 @@
                   "ap2ID": 1742255608272
                 }
               ],
-              "fileTypeVersion": 1
+              "fileTypeVersion": 1.1
             },
             {
               "atomType": "Tag",
@@ -3195,7 +3195,7 @@
               "ap2ID": 1742080091921
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Rotate",
@@ -3319,7 +3319,7 @@
           "ap2ID": 1742183009734
         }
       ],
-      "fileTypeVersion": 1
+      "fileTypeVersion": 1.1
     },
     {
       "atomType": "Molecule",
@@ -3626,7 +3626,7 @@
               "ap2ID": 1742406629650
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Rectangle",
@@ -3906,7 +3906,7 @@
               "ap2ID": 1742409507438
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Molecule",
@@ -4117,7 +4117,7 @@
               "ap2ID": 1742411517985
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         }
       ],
       "allConnectors": [
@@ -4172,7 +4172,7 @@
           "ap2ID": 1742406904425
         }
       ],
-      "fileTypeVersion": 1
+      "fileTypeVersion": 1.1
     },
     {
       "atomType": "Molecule",
@@ -4196,8 +4196,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0179,
-          "y": 0.1082,
+          "x": 0.0176,
+          "y": 0.1065,
           "uniqueID": 1742255497127,
           "name": "Geometry",
           "type": "number",
@@ -4450,12 +4450,12 @@
           "ap2ID": 1742255808398
         }
       ],
-      "fileTypeVersion": 1
+      "fileTypeVersion": 1.1
     },
     {
       "atomType": "Color",
-      "x": 0.4594,
-      "y": 0.2472,
+      "x": 0.4553,
+      "y": 0.2225,
       "uniqueID": "id-642",
       "ioValues": [
         {
@@ -4463,7 +4463,8 @@
           "ioValue": "__GEOMETRY_INPUT__"
         }
       ],
-      "selectedColor": "Yellow"
+      "selectedColor": "Custom",
+      "customColor": "#5a86ce"
     }
   ],
   "allConnectors": [
@@ -4519,6 +4520,6 @@
     }
   ],
   "unitsKey": "Inches",
-  "fileTypeVersion": 1,
-  "filetypeVersion": 1
+  "fileTypeVersion": 1.1,
+  "filetypeVersion": 1.1
 }
